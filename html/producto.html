@@ -1,0 +1,132 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del producto - MiTienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mi">MI</span><span class="logo-tienda">TIENDA</span></a>
+      <div class="search-bar">
+        <input id="search-input" type="text" placeholder="Que estas buscando? Ej: Camisas, Relojes...">
+        <button type="button" aria-label="Buscar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <div id="search-suggestions" class="search-suggestions"></div>
+      </div>
+      <nav class="top-links">
+        <a href="index.html">INICIO</a>
+        <a href="catalogo.html">CATALOGO</a>
+        <a href="sobre-nosotros.html">NOSOTROS</a>
+        <a href="contacto.html">CONTACTO</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cuenta.html">MI CUENTA</a>
+        <a href="carrito.html" class="cart-mini">CARRITO <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container detail-page">
+    <section class="detail-layout">
+      <div class="gallery">
+        <div id="thumbs" class="thumbs"></div>
+        <div class="main-photo">
+          <img id="main-image" alt="Producto">
+        </div>
+      </div>
+
+      <div>
+        <p id="detail-brand" class="product-brand-detail"></p>
+        <h1 id="detail-name" class="product-title-detail"></h1>
+
+        <div class="detail-price-row">
+          <div id="detail-price" class="detail-price"></div>
+          <span id="detail-stock" class="stock-pill"></span>
+        </div>
+
+        <p id="detail-description" class="detail-description"></p>
+
+        <p class="label">COLOR: Volt / Black / White</p>
+        <div id="detail-colors" class="color-row"></div>
+
+        <p class="label">TALLA DISPONIBLE (US)</p>
+        <div id="detail-sizes" class="sizes"></div>
+
+        <div class="buy-row">
+          <div class="qty">
+            <button id="qty-minus" type="button">-</button>
+            <span id="qty-value">1</span>
+            <button id="qty-plus" type="button">+</button>
+          </div>
+          <button id="add-main" class="add-main" type="button"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> AGREGAR AL CARRITO</button>
+        </div>
+
+        <button class="favorite" type="button">GUARDAR EN FAVORITOS</button>
+
+        <div class="benefits">
+          <p><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="13" x="1" y="8" rx="2"/><path d="M5 8V5a1 1 0 0 1 1-1h7"/><path d="M16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="1.5"/><circle cx="18.5" cy="18.5" r="1.5"/></svg> Envio gratis por compras superiores a $200.000</p>
+          <p>Garantia oficial de 6 meses por defectos de fabrica</p>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="related-title">PRODUCTOS RELACIONADOS</h2>
+    <section id="related-grid" class="related-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mi">MI</span><span class="logo-tienda">TIENDA</span></a>
+        <p>La mejor seleccion de calzado y tecnologia con envios a todo el pais.</p>
+      </div>
+      <div>
+        <h4>CENTRO DE AYUDA</h4>
+        <a href="sobre-nosotros.html">Sobre Nosotros</a>
+        <a href="faq.html">Preguntas Frecuentes</a>
+        <a href="devoluciones.html">Politicas de Devolucion</a>
+      </div>
+      <div>
+        <h4>CONTACTO</h4>
+        <p><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Neiva, Huila</p>
+        <p><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 6L2 7"/></svg> soporte@mitienda.com</p>
+        <a href="contacto.html">Formulario de contacto</a>
+      </div>
+      <div>
+        <h4>BOLETIN</h4>
+        <div class="newsletter">
+          <input type="email" placeholder="Tu correo">
+          <button type="button" aria-label="Enviar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <template id="related-card-template">
+    <article class="card">
+      <a class="card-image-link" href="#">
+        <img class="card-image" alt="">
+      </a>
+      <p class="card-brand"></p>
+      <h3 class="card-title"></h3>
+      <p class="card-price"></p>
+    </article>
+  </template>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/producto.js"></script>
+</body>
+</html>
+
+
+
+
+
+
